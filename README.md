@@ -33,7 +33,7 @@
 ## 🌐 Conecte-se comigo
 <div>
 
-<a href="https://www.linkedin.com/in/sophia-a-14072b356/" target="_blank">
+<a href="https://www.linkedin.com/in/sophiaalmeida43/" target="_blank">
 <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
@@ -45,10 +45,8 @@
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
 </a>
 
-<a href="https://drive.google.com/file/d/19Q-5lxhvF3FNb0BryZ9556eFH2jemwKz/view?usp=sharing" target="_blank">
-<img height="75" width="55" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPdZPbJRMH5IhhgwOS0induTDWf_E-rErCy5k5yDcf--WYvjA8VOZ11tgXMNguMVkhGXc&usqp=CAU">
-</a>
 </div>
+
 <br>
 
 <img align="left" alt="GitHub Statistics - Sophia Almeida" height="200"
